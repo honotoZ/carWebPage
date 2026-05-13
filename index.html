@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>
+        tailwind.config={
+            theme:{
+                extend:{
+                    animation:{
+                        pop:'pop 0.9s ease-out forwards',
+                        slideIn:'slideIn 0.8s ease-out forwards',
+                        nav:'nav 0.9s ease-out forwards',
+                        icon:'icon 0.9s ease-out forwards',
+                        square:'square 0.9s ease-out forwards',
+                        square1:'square1 0.9s ease-out forwards',
+                        button:'button 0.9s ease-out forwards',
+                        pTag:'pTag 0.8s ease-out forwards',
+                        header:'header 0.9s ease-out forwards',
+                        subHeader:'subHeader 0.9s ease-out forwards'
+                    },
+                    keyframes:{
+                        pop:{
+                            '0%':{transform:'scale(0.3)',opacity:'0'},
+                            '100%':{transform:'scale(1)',opacity:'1'}
+                        },
+                        slideIn:{
+                            '0%':{transform:'translateX(-110px)', opacity:'0'},
+                            '100%':{transform:'translateX(0)',opacity:'1'}
+                        },
+                        nav:{
+                            '0%':{transform:'translateY(90px)',opacity:'0'},
+                            '100%':{transform:'translateY(0)',opacity:'1'}
+                        },
+                        icon:{
+                            '0%':{transform:'translateX(110px)',opacity:'0'},
+                            '100%':{transform:'translateX(0)',opacity:'1'}
+                        },
+                        square:{
+                            '0%':{transform:'translateX(110px) rotate(41deg)',opacity:'0'},
+                            '100%':{transform:'translateX(0) rotate(41deg)',opacity:'1'}
+                        },
+                        square1:{
+                            '0%':{transform:'scale(1.1) rotate(41deg)',opacity:'0'},
+                            '100%':{transform:'scale(1) rotate(41deg)',opacity:'1'}
+                        },
+                        button:{
+                            '0%':{transform:'translateX(-115px)',opacity:'0'},
+                            '100%':{transform:'translateX(0)',opacity:'1'}
+                        },
+                        pTag:{
+                            '0%':{transform:'translateX(-110px)',opacity:'0'},
+                            '100%':{transform:'translateX(0)',opacity:'1'}
+                        },
+                        header:{
+                            '0%':{transform:'translateY(-110px)',opacity:'0'},
+                            '100%':{transform:'translateY(0)',opacity:'1'}
+                        },
+                        subHeader:{
+                            '0%':{transform:'translateY(-90px)',opacity:'0'},
+                            '100%':{transform:'translateY(0)',opacity:'1'}
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="flex flex-col relative overflow-hidden">
+        <div class="w-[85%] mx-auto flex justify-between items-center py-3 z-30">
+            <div class="text-3xl font-semibold text-gray-700 cursor-pointer animate-slideIn">Beg Joker.</div>
+            <div class="flex font-medium gap-2 p-2">
+                <div class="cursor-pointer p-2 hover:text-blue-700 animate-nav [animation-delay:100ms]">Home</div>
+                <div class="cursor-pointer p-2 hover:text-blue-700 animate-nav [animation-delay:200ms]">About</div>
+                <div class="cursor-pointer p-2 hover:text-blue-700 animate-nav [animation-delay:300ms]">Services</div>
+                <div class="cursor-pointer p-2 hover:text-blue-700 animate-nav [animation-delay:400ms]">Featured</div>
+                <div class="cursor-pointer p-2 hover:text-blue-700 animate-nav [animation-delay:500ms]">Contact</div>
+            </div>
+            <div class="flex text-xl gap-10 px-4">
+                <div class="relative w-11 h-11 flex items-center justify-center cursor-pointer group">
+                    <div class="absolute inset-0 border border-white rotate-[41deg] opacity-0 group-hover:opacity-100"></div>
+                    <i class="fa-brands fa-facebook cursor-pointer animate-icon [animation-delay:200ms]"></i>
+                </div>
+                <div class="relative w-11 h-11 flex items-center justify-center cursor-pointer group">
+                    <div class="absolute inset-0 border border-white rotate-[41deg] opacity-0 group-hover:opacity-100"></div>
+                    <i class="fa-brands fa-twitter cursor-pointer animate-icon [animation-delay:300ms]"></i>
+                </div>
+                <div class="relative w-11 h-11 flex items-center justify-center cursor-pointer group">
+                    <div class="absolute inset-0 border border-white rotate-[41deg] opacity-0 group-hover:opacity-100"></div>
+                    <i class="fa-brands fa-square-instagram cursor-pointer animate-icon [animation-delay:400ms]"></i>
+                </div>
+            </div>
+        </div>
+        <div class="w-[85%] mx-auto h-screen flex justify-between items-center">
+            <div class="w-[55%] h-[50%] flex flex-col gap-6">
+                <div class="text-6xl font-medium text-gray-800 animate-header [animation-delay:600ms]">Car Dealing Experience.</div>
+                <div class="text-4xl font-normal text-blue-700 animate-subHeader [animation-delay:200ms]">Readfinde!</div>
+                <p class="w-[90%] animate-pTag [animation-delay:400ms]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                Sequi earum sapiente vero. Eveniet perspiciatis blanditiis quas 
+                inventore ratione aperiam sunt, reprehenderit consequatur maiores 
+                voluptas dicta mollitia delectus exercitationem optio assumenda.
+                </p>
+                <div class="w-[20%] p-3 text-center text-white bg-blue-700 rounded cursor-pointer animate-button [animation-delay:700ms]">Explore Cars</div>
+            </div>
+            <div class="w-[50%] h-[50%]">
+                <div class="absolute top-[-6rem] left-[61rem] w-[48rem] h-[37rem] bg-blue-700 z-0 rotate-[41deg] animate-square [animation-delay:300ms]"></div>
+                <div class="absolute top-[9rem] left-[60rem] w-[24rem] h-[25rem] border-[22px] border-blue-700 bg-white z-10 rotate-[41deg] shadow-[-15px_15px_25px_rgba(0,0,0,0.35)] animate-square1 [animation-delay:500ms]"></div>
+                <img src="car.png" class="w-[100%] h-[100%] relative z-20 animate-pop [animation-delay:700ms]" alt="no image">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
